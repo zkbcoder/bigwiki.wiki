@@ -3,6 +3,8 @@
 * 手机无法安装谷歌服务的没有广告id
 # 找不到谷歌设置情况
 * 下载“Launcher for Google Settings and My Account ” app
+# 官方文档
+[谷歌官方](https://support.google.com/admob/answer/9691433)
 ***
 
 ![image](https://user-images.githubusercontent.com/13819146/183554606-f5010a45-8db6-49c1-a767-98231266c300.png)
