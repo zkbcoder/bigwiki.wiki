@@ -1,6 +1,6 @@
 # 找到谷歌设置，每个手机不一样
 * OnePlus: 设置->其他设置->Google->广告
-
+* 手机无法安装谷歌服务的没有广告id
 ***
 
 ![image](https://user-images.githubusercontent.com/13819146/183554606-f5010a45-8db6-49c1-a767-98231266c300.png)
